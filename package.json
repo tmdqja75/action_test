@@ -1,0 +1,13 @@
+{
+  "name": "action_test",
+  "version": "1.0.0",
+  "description": "A sample project for test coverage analysis",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
